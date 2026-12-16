@@ -1,0 +1,6 @@
+{"name": "trace-off", "mode": "off", "trace": true, "mp4_sha256": "47cce8ea1e4f5e1846092e76d885abb55be4af31032db5fab2277cfdfa7e7d73", "seconds": 332.9522, "dit_peak_bytes": 27392658432}
+{"name": "trace-on", "mode": "on", "trace": true, "mp4_sha256": "47cce8ea1e4f5e1846092e76d885abb55be4af31032db5fab2277cfdfa7e7d73", "seconds": 323.9502, "dit_peak_bytes": 25212401152}
+{"name": "time-1-off", "mode": "off", "trace": false, "mp4_sha256": "47cce8ea1e4f5e1846092e76d885abb55be4af31032db5fab2277cfdfa7e7d73", "seconds": 330.8634}
+{"name": "time-1-on", "mode": "on", "trace": false, "mp4_sha256": "47cce8ea1e4f5e1846092e76d885abb55be4af31032db5fab2277cfdfa7e7d73", "seconds": 322.1127}
+{"name": "time-2-on", "mode": "on", "trace": false, "mp4_sha256": "47cce8ea1e4f5e1846092e76d885abb55be4af31032db5fab2277cfdfa7e7d73", "seconds": 322.1216}
+{"name": "time-2-off", "mode": "off", "trace": false, "mp4_sha256": "47cce8ea1e4f5e1846092e76d885abb55be4af31032db5fab2277cfdfa7e7d73", "seconds": 330.9729}

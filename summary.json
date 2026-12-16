@@ -1,0 +1,9 @@
+{
+  "different_tensors": [],
+  "mp4_identical": true,
+  "peak_saved_MiB": 2079.25537109375,
+  "off_median_s": 330.91814999999997,
+  "on_median_s": 322.11715000000004,
+  "latency_reduction_pct": 2.6595700477595234,
+  "stable_video": true
+}

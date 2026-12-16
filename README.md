@@ -4,7 +4,7 @@ Both files are **model-generated videos**. They share the same bytes, so the two
 
 [OFF output](off.mp4) · [ON output](on.mp4) · [Timings](timings.txt) · [Raw runs](runs.jsonl) · [Tensor hashes](tensor-sha256.csv)
 
-The experiment used vLLM-Omni f9f402038c9eb0f029c32c3457cb78921bac214a with the Wan implementation loaded into both processes. The tested Wan source and test files match the Python syntax trees in proposed commit 9f9ed6b5d842b1bba481de52e732bbfb9d9fd34e based on 1cf3236a6728268fbe16de830b17f4eee8a8f723. The original test ran before the final commit. The final repository head was not benchmarked separately.
+The experiment used vLLM-Omni f9f402038c9eb0f029c32c3457cb78921bac214a with the Wan implementation loaded into both processes. The tested Wan source and test files match the Python syntax trees in proposed commit e2a16630fd4d6c3d1bf34a5b538d7d9d9397a8bb based on 87aadefd32fd7de846d23d03341256ab92c23296. The original test ran before the final commit. The final repository head was not benchmarked separately.
 
 Use the matching deploy YAML in this branch. Set MODEL to a local copy of Wan-AI/Wan2.2-TI2V-5B-Diffusers. The example image is examples/i2v_input.JPG, SHA-256 077e3d965090c9028c69c00931675f42e1acc815c6eb450ab291b3b72d211a8e.
 
